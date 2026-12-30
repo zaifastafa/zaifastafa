@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="I've been shipping apps since 2013. Android apps, web apps and online stores. Below are the icons of 6 apps I built.">
+<img src="assets/header.svg" width="100%" alt="I've been building apps since 2013. Android apps, web apps and online stores. Below are the icons of 6 apps I built.">
 
 I build online stores for a living, and Android and web apps on the side. I wrote my first HTML at 12, put my first app on the Play Store in 2013, and Shopware has been my main platform since 2018.
 
@@ -43,6 +43,7 @@ Latest blog posts:
 - **Shopware core:** 5 merged PRs, covering [cart discounts](https://github.com/shopware/shopware/pull/19222), [`theme:create` scaffolding](https://github.com/shopware/shopware/pull/18228), the admin date filter ([#16873](https://github.com/shopware/shopware/pull/16873), [#16380](https://github.com/shopware/shopware/pull/16380)) and the [admin menu](https://github.com/shopware/shopware/pull/16219).
 - **Findologic:** core developer on [its Shopware plugins](https://github.com/findologic/plugin-shopware-6) from 2019 to 2022, with [116 merged PRs](https://github.com/search?q=author%3Azaifastafa+is%3Apr+is%3Amerged+org%3Afindologic&type=pullrequests).
 - **[ElixDigiAdminGuard](https://github.com/zaifastafa/ElixDigiAdminGuard):** my Shopware 6 plugin that finds inactive admin accounts and can disable them.
+- **[Snapnotate](https://github.com/zaifastafa/snapnotate):** my Chrome extension for taking and marking up screenshots. Captures stay on your machine.
 - **Smaller fixes:** [shopware/docs](https://github.com/shopware/docs/pull/660), [shopware-docker](https://github.com/shyim/shopware-docker/pull/138), [Mollie for Shopware 6](https://github.com/mollie/Shopware6/pull/222) and [FroshDevelopmentHelper](https://github.com/FriendsOfShopware/FroshDevelopmentHelper/pull/27).
 
 You can reach me through [huzaifamustafa.com](https://huzaifamustafa.com) or at [info@huzaifamustafa.com](mailto:info@huzaifamustafa.com).
