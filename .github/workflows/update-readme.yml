@@ -1,0 +1,24 @@
+name: Update README
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 .github/update_readme.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # Commits by github-actions[bot] don't count as profile contributions, so the owner is the author.
+      - run: |
+          git config user.name 'Huzaifa Mustafa'
+          git config user.email '24492269+zaifastafa@users.noreply.github.com'
+          git diff --quiet || { git commit -am 'docs: daily README update' && git push; }
