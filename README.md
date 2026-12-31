@@ -20,7 +20,7 @@ They're all free, with no ads.
 ## Lately
 
 <!-- live:start -->
-7,137 contributions in the past year, 237 of them in the last 7 days.
+7,188 contributions in the past year, 218 of them in the last 7 days.
 
 Latest blog posts:
 
@@ -28,7 +28,7 @@ Latest blog posts:
 - [Shopware plugin compatibility check before a major update](https://huzaifamustafa.com/blog/shopware-plugin-compatibility-check/)
 - [Who patches your Shopware shop when a security fix drops?](https://huzaifamustafa.com/blog/who-patches-your-shopware-shop/)
 
-<sub>Updated 30 December 2026</sub>
+<sub>Updated 31 December 2026</sub>
 <!-- live:end -->
 
 ## Stores and client work
