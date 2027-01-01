@@ -35,7 +35,7 @@ Latest blog posts:
 
 I run two brands: [Elixent Digital](https://www.elixentdigital.com) for Shopware, and [Synhex Solutions](https://www.synhex.solutions) for custom web and mobile work.
 
-- I've shipped 166 Shopware plugins, and I'm a Shopware 6 Certified Advanced Developer.
+- I've shipped 166 Shopware plugins as a [freelance Shopware developer](https://huzaifamustafa.com/shopware-freelancer/) ([auf Deutsch](https://huzaifamustafa.com/de/shopware-freelancer/)), and I'm a Shopware 6 Certified Advanced Developer.
 - One product import of 530K+ SKUs went [from 33 hours to 2.8](https://huzaifamustafa.com/case-studies/shopware-slashing-import-times/).
 - A plant nursery's shop gets its [cross-selling rules from an LLM](https://huzaifamustafa.com/case-studies/shopware-ai-cross-selling-pipeline/).
 - [Sugar Break](https://sugarbreak.pk), a home bakery in Karachi, runs on a storefront and costing app that [replaced a 1,900-formula spreadsheet](https://huzaifamustafa.com/case-studies/sugar-break-bakery-platform/).
